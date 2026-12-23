@@ -31,9 +31,9 @@ Once installed, sign in via OAuth when prompted. On the Apitally consent screen,
 
 ## Example prompts
 
-- `Why are POST /orders requests from Acme failing this morning?`
-- `Who are the top 10 consumers of our API, and which parts of the API do each of them use?`
-- `Set up an alert for our prod API if the 5xx error rate goes above 5% over 15 minutes.`
+- `Set up Apitally monitoring in this project`
+- `Debug my API's most frequent error in this codebase using Apitally`
+- `Find which consumers of my API are hitting the most errors using Apitally`
 
 ## Support and documentation
 
